@@ -1,15 +1,18 @@
-<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/name-dark.png"><img src="assets/night-station/name-light.png" width="425" alt="Rakshit Rangarajan"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/name-dark.png"><img src="assets/night-station/name-light.png" width="425" alt="Rakshit Rangarajan"></picture></h1>
 
-<img src="assets/night-station/designation.svg" width="740" alt="AI Solutions Engineer · Full-Stack Developer · Automation Builder">
+<div align="center">
+<img src="assets/night-station/designation.svg" width="560" alt="AI Solutions Engineer · Full-Stack Developer · Automation Builder">
+<p>I build local AI models and workflow tools that fit into everyday work.</p>
+<p><a href="#featured-projects">Projects</a> · <a href="PROJECT-ECOSYSTEM.md">Ecosystem</a> · <a href="#metro-stops">Metro</a> · <a href="https://rakshitr.co.in">Website</a></p>
+</div>
 
-I build AI tools that fit into everyday work, from a model small enough to run inside a Windows app to a visual editor for assembling AI workflows.
-
-[Project ecosystem](PROJECT-ECOSYSTEM.md) · [Featured projects](#featured-projects) · [More projects](#more-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
-
+<div align="center">
 <a href="https://rakshitr.co.in"><img src="./assets/cyberpunk_ai_architect_workspace.png" alt="Rakshit Rangarajan as an anime AI architect in a futuristic workspace" width="100%" /></a>
+</div>
 
-> **“I’m lazy so I automate.”**
+<p align="center"><strong>“I’m lazy so I automate.”</strong></p>
 
+<div align="center">
 <a href="#featured-projects">
 <picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/mixtape-dark-mobile.svg">
@@ -18,28 +21,7 @@ I build AI tools that fit into everyday work, from a model small enough to run i
   <img src="assets/night-station/mixtape-light-wide.svg" width="100%" alt="Project mixtape and terminal tracklist. Open the project links.">
 </picture>
 </a>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
-
-<a href="PROJECT-ECOSYSTEM.md">
-<picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-mobile.svg">
-  <source media="(max-width: 650px)" srcset="assets/night-station/connections-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-wide.svg">
-  <img src="assets/night-station/connections-light-wide.svg" width="100%" alt="Explore the connections between individual apps">
-</picture>
-</a>
-
-<a href="PROJECT-ECOSYSTEM.md">
-<picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-mobile.svg">
-  <source media="(max-width: 650px)" srcset="assets/night-station/ecosystem-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-wide.svg">
-  <img src="assets/night-station/ecosystem-light-wide.svg" width="100%" alt="Open the AI project ecosystem map and its connection guide">
-</picture>
-</a>
-
-[Explore how the 19 projects connect](PROJECT-ECOSYSTEM.md)
+</div>
 
 ### Featured projects
 
@@ -54,8 +36,40 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="210" alt="Project Metro"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
+<div align="center">
+<a href="PROJECT-ECOSYSTEM.md">
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/connections-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-wide.svg">
+  <img src="assets/night-station/connections-light-wide.svg" width="100%" alt="Explore the connections between individual apps">
+</picture>
+</a>
+</div>
+
+<details>
+<summary>See all 19 projects on the ecosystem map</summary>
+
+<div align="center">
+<a href="PROJECT-ECOSYSTEM.md">
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/ecosystem-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-wide.svg">
+  <img src="assets/night-station/ecosystem-light-wide.svg" width="100%" alt="Open the AI project ecosystem map and its connection guide">
+</picture>
+</a>
+</div>
+
+</details>
+
+<p align="center"><a href="PROJECT-ECOSYSTEM.md">Read the connection guide</a></p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="210" alt="Project Metro"></picture></h2>
+
+<div align="center">
 <a href="#metro-stops">
 <picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-mobile.svg">
@@ -64,8 +78,7 @@ I build AI tools that fit into everyday work, from a model small enough to run i
   <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Open the Project Metro directory of repositories by language">
 </picture>
 </a>
-
-[View metro stops](#metro-stops)
+</div>
 
 ### Metro stops
 
@@ -77,14 +90,15 @@ Each stop is a project, grouped by its primary language on GitHub. Private repos
 - **HTML** · [ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit) · [The Office](https://github.com/Rakshit-Rangarajan/The-Office) <sub>private</sub>
 - **Unclassified** · [Iris](https://github.com/Rakshit-Rangarajan/Iris) <sub>private</sub> · [MNEMOS](https://github.com/Rakshit-Rangarajan/MNEMOS) <sub>private</sub> · [Project Athena](https://github.com/Rakshit-Rangarajan/Project-Athena) <sub>private</sub> · [PULSE](https://github.com/Rakshit-Rangarajan/PULSE) <sub>private</sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
-I’m a software engineer with a master’s in Artificial Intelligence from Cardiff University. I work on agent workflows, source-grounded retrieval, and the interfaces and infrastructure that make them usable.
+<p align="center">I’m a software engineer with a master’s in Artificial Intelligence from Cardiff University. I work on agent workflows, source-grounded retrieval, and the interfaces and infrastructure that make them usable.</p>
 
 ---
 
-## Get in touch
+<h2 align="center">Get in touch</h2>
 
-[Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/) · [Browse public repositories](https://github.com/Rakshit-Rangarajan?tab=repositories)
-
-<a href="https://rakshitr.co.in"><img src="assets/night-station/footer.svg" width="740" alt="Open Rakshit’s website"></a>
+<div align="center">
+<p><a href="https://www.linkedin.com/in/rakshit-rangarajan/">LinkedIn</a> · <a href="https://github.com/Rakshit-Rangarajan?tab=repositories">Public repositories</a></p>
+<a href="https://rakshitr.co.in"><img src="assets/night-station/footer.svg" width="560" alt="Visit rakshitr.co.in"></a>
+</div>

@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="412" viewBox="0 0 460 412" role="img" aria-labelledby="title desc"><title id="title">How the apps connect</title><desc id="desc">Three chains explain related products, shared patterns, and possible reuse.</desc><g font-family="system-ui,sans-serif">
-<rect x="1" y="1" width="458" height="410" rx="18" fill="#fff4f7" stroke="#dcaec0"/>
-<text x="25" y="37" font-size="26" font-weight="730" fill="#4d1b30" text-anchor="start">How the apps connect</text>
-<rect x="16" y="62" width="428" height="94" rx="12" fill="#fffafd" stroke="#dcaec0"/>
-<text x="31" y="85" font-size="16" font-weight="700" fill="#4d1b30" text-anchor="start">Specialist routing</text>
-<path d="M82 118H230" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="156.0" y="110" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Product family</text>
-<path d="M230 118H378" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<text x="304.0" y="110" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Possible reuse</text>
-<circle cx="82" cy="118" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="82" y="143" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">AERO</text>
-<circle cx="230" cy="118" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="230" y="143" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">AERO-BM</text>
-<circle cx="378" cy="118" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="378" y="143" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">Iris</text>
-<rect x="16" y="171" width="428" height="94" rx="12" fill="#fffafd" stroke="#dcaec0"/>
-<text x="31" y="194" font-size="16" font-weight="700" fill="#4d1b30" text-anchor="start">Source attribution</text>
-<path d="M82 227H230" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="156.0" y="219" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
-<path d="M230 227H378" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<text x="304.0" y="219" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Possible reuse</text>
-<circle cx="82" cy="227" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="82" y="252" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">Mnemosyne</text>
-<circle cx="230" cy="227" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="230" y="252" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">Hermes</text>
-<circle cx="378" cy="227" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="378" y="252" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">Orb</text>
-<rect x="16" y="280" width="428" height="94" rx="12" fill="#fffafd" stroke="#dcaec0"/>
-<text x="31" y="303" font-size="16" font-weight="700" fill="#4d1b30" text-anchor="start">Practice and feedback</text>
-<path d="M82 336H230" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="156.0" y="328" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
-<path d="M230 336H378" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="304.0" y="328" font-size="11" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
-<circle cx="82" cy="336" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="82" y="361" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">SayCymraeg</text>
-<circle cx="230" cy="336" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="230" y="361" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">NeuralForge</text>
-<circle cx="378" cy="336" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
-<text x="378" y="361" font-size="13" font-weight="650" fill="#4d1b30" text-anchor="middle">ForgeFit</text>
+<rect x="1" y="1" width="458" height="410" rx="18" fill="#f8f4fc" stroke="#cbbedb"/>
+<text x="25" y="37" font-size="26" font-weight="730" fill="#2e213a" text-anchor="start">How the apps connect</text>
+<rect x="16" y="62" width="428" height="94" rx="12" fill="#fefbff" stroke="#cbbedb"/>
+<text x="31" y="85" font-size="16" font-weight="700" fill="#2e213a" text-anchor="start">Specialist routing</text>
+<path d="M82 118H230" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.0" y="110" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Product family</text>
+<path d="M230 118H378" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text x="304.0" y="110" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Possible reuse</text>
+<circle cx="82" cy="118" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="82" y="143" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">AERO</text>
+<circle cx="230" cy="118" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="230" y="143" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">AERO-BM</text>
+<circle cx="378" cy="118" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="378" y="143" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">Iris</text>
+<rect x="16" y="171" width="428" height="94" rx="12" fill="#fefbff" stroke="#cbbedb"/>
+<text x="31" y="194" font-size="16" font-weight="700" fill="#2e213a" text-anchor="start">Source attribution</text>
+<path d="M82 227H230" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.0" y="219" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Shared pattern</text>
+<path d="M230 227H378" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text x="304.0" y="219" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Possible reuse</text>
+<circle cx="82" cy="227" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="82" y="252" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">Mnemosyne</text>
+<circle cx="230" cy="227" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="230" y="252" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">Hermes</text>
+<circle cx="378" cy="227" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="378" y="252" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">Orb</text>
+<rect x="16" y="280" width="428" height="94" rx="12" fill="#fefbff" stroke="#cbbedb"/>
+<text x="31" y="303" font-size="16" font-weight="700" fill="#2e213a" text-anchor="start">Practice and feedback</text>
+<path d="M82 336H230" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.0" y="328" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Shared pattern</text>
+<path d="M230 336H378" fill="none" stroke="#953f68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="304.0" y="328" font-size="11" font-weight="600" fill="#604d72" text-anchor="middle">Shared pattern</text>
+<circle cx="82" cy="336" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="82" y="361" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">SayCymraeg</text>
+<circle cx="230" cy="336" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="230" y="361" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">NeuralForge</text>
+<circle cx="378" cy="336" r="7" fill="#fefbff" stroke="#953f68" stroke-width="3"/>
+<text x="378" y="361" font-size="13" font-weight="650" fill="#2e213a" text-anchor="middle">ForgeFit</text>
 </g></svg>

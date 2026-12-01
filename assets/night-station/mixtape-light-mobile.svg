@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="600" viewBox="0 0 470 600" role="img" aria-labelledby="title desc"><title id="title">Project mixtape</title><desc id="desc">An illustrated cassette and terminal tracklist. AERO is the featured project. Open the project list for links to all seven apps.</desc><style>.reel{animation:spin 7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.reel{animation:none}}</style>
-<rect x="1" y="1" width="468" height="598" fill="#fff4f7" stroke="#deb0bf" rx="18"/>
-<text x="28" y="40" fill="#441b2b" font-size="30" font-weight="750" font-family="system-ui,sans-serif" text-anchor="start">Project mixtape</text>
-<text x="28" y="64" fill="#693d53" font-size="15" font-weight="500" font-family="system-ui,sans-serif" text-anchor="start">Seven AI apps to explore</text>
-<rect x="26" y="83" width="418" height="196" fill="#fffafd" stroke="#deb0bf" rx="15"/>
+<rect x="1" y="1" width="468" height="598" fill="#f8f4fc" stroke="#cbbedb" rx="18"/>
+<text x="28" y="40" fill="#2e213a" font-size="30" font-weight="750" font-family="system-ui,sans-serif" text-anchor="start">Project mixtape</text>
+<text x="28" y="64" fill="#604d72" font-size="15" font-weight="500" font-family="system-ui,sans-serif" text-anchor="start">Seven AI apps to explore</text>
+<rect x="26" y="83" width="418" height="196" fill="#fefbff" stroke="#cbbedb" rx="15"/>
 <rect x="41" y="97" width="388" height="121" fill="#f7e6ce" stroke="none" rx="8"/>
 <rect x="41" y="97" width="388" height="23" fill="#762c48" stroke="none" rx="6"/>
 <text x="55" y="113" fill="#fff3f6" font-size="12" font-weight="720" font-family="ui-monospace,Consolas,monospace" text-anchor="start">SIDE A  /  LOCAL AI &amp; APPLIED ML</text>
@@ -14,36 +14,36 @@
 <circle cx="360" cy="186" r="15" fill="#533345" stroke="#976378"/>
 <circle cx="360" cy="186" r="5" fill="#f7e6ce" stroke="none"/>
 <g class="reel" style="transform-origin:360px 186px"><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(0 360 186)"/><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(60 360 186)"/><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(120 360 186)"/><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(180 360 186)"/><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(240 360 186)"/><circle cx="360" cy="176" r="1.9" fill="#f5d9c4" transform="rotate(300 360 186)"/></g>
-<rect x="42" y="225" width="386" height="40" fill="#fff4f7" stroke="#deb0bf" rx="7"/>
-<text x="54" y="250" fill="#9b2c50" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace" text-anchor="start">▶  NOW FEATURED</text>
-<text x="188" y="250" fill="#441b2b" font-size="17" font-weight="750" font-family="system-ui,sans-serif" text-anchor="start">AERO</text>
-<text x="416" y="250" fill="#693d53" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace" text-anchor="end">OFFLINE ROUTING</text>
-<rect x="26" y="313" width="418" height="252" fill="#fffafd" stroke="#deb0bf" rx="12"/>
-<rect x="26" y="313" width="418" height="33" fill="#fff4f7" stroke="#deb0bf" rx="10"/>
-<circle cx="43" cy="329" r="3" fill="#9b2c50" stroke="none"/>
-<circle cx="55" cy="329" r="3" fill="#693d53" stroke="none"/>
-<circle cx="67" cy="329" r="3" fill="#693d53" stroke="none"/>
-<text x="87" y="334" fill="#9b2c50" font-size="13" font-weight="720" font-family="ui-monospace,Consolas,monospace" text-anchor="start">~/projects $ ls</text>
-<rect x="36" y="351" width="398" height="24" fill="#fff4f7" stroke="#deb0bf" rx="5"/>
-<text x="45" y="368" fill="#9b2c50" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">01</text>
-<text x="78" y="368" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">AERO</text>
-<text x="426" y="368" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Local model</text>
-<text x="45" y="395" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">02</text>
-<text x="78" y="395" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">PromptFlow Studio</text>
-<text x="426" y="395" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Workflow editor</text>
-<text x="45" y="422" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">03</text>
-<text x="78" y="422" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">SayCymraeg</text>
-<text x="426" y="422" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Welsh tutor</text>
-<text x="45" y="449" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">04</text>
-<text x="78" y="449" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">Orb</text>
-<text x="426" y="449" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Chat widget</text>
-<text x="45" y="476" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">05</text>
-<text x="78" y="476" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">HTML Email Builder</text>
-<text x="426" y="476" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Email design</text>
-<text x="45" y="503" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">06</text>
-<text x="78" y="503" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">ForgeFit</text>
-<text x="426" y="503" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Fitness planner</text>
-<text x="45" y="530" fill="#693d53" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">07</text>
-<text x="78" y="530" fill="#441b2b" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">CrypticScribe</text>
-<text x="426" y="530" fill="#693d53" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Training decks</text>
+<rect x="42" y="225" width="386" height="40" fill="#f8f4fc" stroke="#cbbedb" rx="7"/>
+<text x="54" y="250" fill="#953f68" font-size="12" font-weight="700" font-family="ui-monospace,Consolas,monospace" text-anchor="start">▶  NOW FEATURED</text>
+<text x="188" y="250" fill="#2e213a" font-size="17" font-weight="750" font-family="system-ui,sans-serif" text-anchor="start">AERO</text>
+<text x="416" y="250" fill="#604d72" font-size="11" font-weight="600" font-family="ui-monospace,Consolas,monospace" text-anchor="end">OFFLINE ROUTING</text>
+<rect x="26" y="313" width="418" height="252" fill="#fefbff" stroke="#cbbedb" rx="12"/>
+<rect x="26" y="313" width="418" height="33" fill="#f8f4fc" stroke="#cbbedb" rx="10"/>
+<circle cx="43" cy="329" r="3" fill="#953f68" stroke="none"/>
+<circle cx="55" cy="329" r="3" fill="#604d72" stroke="none"/>
+<circle cx="67" cy="329" r="3" fill="#604d72" stroke="none"/>
+<text x="87" y="334" fill="#953f68" font-size="13" font-weight="720" font-family="ui-monospace,Consolas,monospace" text-anchor="start">~/projects $ ls</text>
+<rect x="36" y="351" width="398" height="24" fill="#f8f4fc" stroke="#cbbedb" rx="5"/>
+<text x="45" y="368" fill="#953f68" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">01</text>
+<text x="78" y="368" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">AERO</text>
+<text x="426" y="368" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Local model</text>
+<text x="45" y="395" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">02</text>
+<text x="78" y="395" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">PromptFlow Studio</text>
+<text x="426" y="395" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Workflow editor</text>
+<text x="45" y="422" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">03</text>
+<text x="78" y="422" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">SayCymraeg</text>
+<text x="426" y="422" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Welsh tutor</text>
+<text x="45" y="449" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">04</text>
+<text x="78" y="449" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">Orb</text>
+<text x="426" y="449" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Chat widget</text>
+<text x="45" y="476" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">05</text>
+<text x="78" y="476" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">HTML Email Builder</text>
+<text x="426" y="476" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Email design</text>
+<text x="45" y="503" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">06</text>
+<text x="78" y="503" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">ForgeFit</text>
+<text x="426" y="503" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Fitness planner</text>
+<text x="45" y="530" fill="#604d72" font-size="11" font-weight="650" font-family="ui-monospace,Consolas,monospace" text-anchor="start">07</text>
+<text x="78" y="530" fill="#2e213a" font-size="14" font-weight="680" font-family="system-ui,sans-serif" text-anchor="start">CrypticScribe</text>
+<text x="426" y="530" fill="#604d72" font-size="12" font-weight="560" font-family="system-ui,sans-serif" text-anchor="end">Training decks</text>
 </svg>
