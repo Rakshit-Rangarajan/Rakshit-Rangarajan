@@ -4,7 +4,7 @@
 
 I build AI tools that fit into everyday work, from a model small enough to run inside a Windows app to a visual editor for assembling AI workflows.
 
-[Featured projects](#featured-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
+[Featured projects](#featured-projects) · [More projects](#more-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
 
 <a href="https://rakshitr.co.in"><img src="./assets/cyberpunk_ai_architect_workspace.png" alt="Rakshit Rangarajan as an anime AI architect in a futuristic workspace" width="100%" /></a>
 
@@ -19,6 +19,13 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 - **AERO** helps you find the right specialist for an engineering task. Its Windows preview includes a bundled model that suggests a specialist as you type, even offline. [Explore the offline model](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model)
 - **PromptFlow Studio** lets you build a workflow on a canvas, test its inputs and outputs, and export it as a JavaScript module. The source preview includes an example path that needs no model provider. [Get the source preview](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases/tag/v0.1.0-preview.1)
 - **SayCymraeg** gives Welsh learners a place to practice vocabulary, hear and repeat phrases, and chat with an Ollama-backed tutor. [Explore SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg)
+
+### More projects
+
+- **[Orb](https://github.com/Rakshit-Rangarajan/orb-bot)** · Style an AI chat widget and embed it in a website using a script, iframe, or React.
+- **[HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder)** · Turn campaign notes into editable email blocks with Gemini, preview the layout, and export HTML.
+- **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
+- **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="227" alt="Commit metro"></picture></h2>
 
