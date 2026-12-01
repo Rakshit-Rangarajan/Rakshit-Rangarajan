@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc"><title id="title">How the apps connect</title><desc id="desc">Three chains explain related products, shared patterns, and possible reuse.</desc><g font-family="system-ui,sans-serif">
+<rect x="1" y="1" width="998" height="342" rx="18" fill="#fff4f7" stroke="#dcaec0"/>
+<text x="25" y="37" font-size="26" font-weight="730" fill="#4d1b30" text-anchor="start">How the apps connect</text>
+<rect x="16" y="64" width="968" height="68" rx="12" fill="#fffafd" stroke="#dcaec0"/>
+<text x="31" y="105" font-size="20" font-weight="700" fill="#4d1b30" text-anchor="start">Specialist routing</text>
+<path d="M490 88H686" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="588.0" y="80" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Product family</text>
+<path d="M686 88H882" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text x="784.0" y="80" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Possible reuse</text>
+<circle cx="490" cy="88" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="490" y="113" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">AERO</text>
+<circle cx="686" cy="88" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="686" y="113" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">AERO-BM</text>
+<circle cx="882" cy="88" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="882" y="113" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">Iris</text>
+<rect x="16" y="147" width="968" height="68" rx="12" fill="#fffafd" stroke="#dcaec0"/>
+<text x="31" y="188" font-size="20" font-weight="700" fill="#4d1b30" text-anchor="start">Source attribution</text>
+<path d="M490 171H686" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="588.0" y="163" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
+<path d="M686 171H882" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text x="784.0" y="163" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Possible reuse</text>
+<circle cx="490" cy="171" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="490" y="196" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">Mnemosyne</text>
+<circle cx="686" cy="171" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="686" y="196" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">Hermes</text>
+<circle cx="882" cy="171" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="882" y="196" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">Orb</text>
+<rect x="16" y="230" width="968" height="68" rx="12" fill="#fffafd" stroke="#dcaec0"/>
+<text x="31" y="271" font-size="20" font-weight="700" fill="#4d1b30" text-anchor="start">Practice and feedback</text>
+<path d="M490 254H686" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="588.0" y="246" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
+<path d="M686 254H882" fill="none" stroke="#a52c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="784.0" y="246" font-size="13" font-weight="600" fill="#704058" text-anchor="middle">Shared pattern</text>
+<circle cx="490" cy="254" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="490" y="279" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">SayCymraeg</text>
+<circle cx="686" cy="254" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="686" y="279" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">NeuralForge</text>
+<circle cx="882" cy="254" r="7" fill="#fffafd" stroke="#a52c54" stroke-width="3"/>
+<text x="882" y="279" font-size="17" font-weight="650" fill="#4d1b30" text-anchor="middle">ForgeFit</text>
+</g></svg>

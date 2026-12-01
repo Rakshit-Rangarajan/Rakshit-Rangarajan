@@ -14,6 +14,15 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 
 <a href="PROJECT-ECOSYSTEM.md">
 <picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/connections-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/connections-dark-wide.svg">
+  <img src="assets/night-station/connections-light-wide.svg" width="100%" alt="Explore the connections between individual apps">
+</picture>
+</a>
+
+<a href="PROJECT-ECOSYSTEM.md">
+<picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-mobile.svg">
   <source media="(max-width: 650px)" srcset="assets/night-station/ecosystem-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-wide.svg">
@@ -36,14 +45,14 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="227" alt="Commit metro"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="210" alt="Project Metro"></picture></h2>
 
 <a href="#metro-stops">
 <picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-mobile.svg">
   <source media="(max-width: 650px)" srcset="assets/night-station/metro-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-wide.svg">
-  <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Open metro stops for public commits and private repositories.">
+  <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Open Project Metro routes and transfer stations">
 </picture>
 </a>
 
@@ -51,13 +60,11 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 
 ### Metro stops
 
-**Public projects**
+The stations represent capabilities. Transfer lines show where apps share a pattern or could reuse an approach.
 
-Three recent commits from each default branch, oldest to newest. Snapshot taken December 1, 2026.
-
-- AERO · [4fa3f19](https://github.com/Rakshit-Rangarajan/AERO/commit/4fa3f1942e9dccee3425972240c6af34ea52cdcc) · [90dde78](https://github.com/Rakshit-Rangarajan/AERO/commit/90dde783777401e1e92eb20ee508b4182408471a) · [c08e149](https://github.com/Rakshit-Rangarajan/AERO/commit/c08e149fdec63cf8af13043b9a37b4ec1f22cf99)
-- PromptFlow Studio · [1c1bc38](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/1c1bc38cc24a4aac0dbdfc284a8f2a253ae0e6d6) · [05e5fb6](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/05e5fb656a5078df73d5d6cae9c8c5df67b8e3f2) · [ca414c5](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/ca414c53774332c403f95678c4f27cd8dad3458e)
-- SayCymraeg · [5b398a7](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/5b398a7b89577deed3c23f6417c56ddb1d92bfc4) · [08679b2](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/08679b26dbe8c8f6090a47721e3cd6fbbcb78c7d) · [2cd6b00](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/2cd6b004658dfc6235daf571f821814bc303217a)
+- **Engineering workflows** connect task drafting, specialist routing, and human review. See [AERO](https://github.com/Rakshit-Rangarajan/AERO) and [PromptFlow Studio](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio).
+- **Evidence and answers** connect source collection, retrieval, and verification. See [Hermes](https://github.com/Rakshit-Rangarajan/Hermes) and [Orb](https://github.com/Rakshit-Rangarajan/orb-bot).
+- **Practice and feedback** connect exercises, practice, feedback, and the next action. See [SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg) and [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge).
 
 **Private projects**
 
