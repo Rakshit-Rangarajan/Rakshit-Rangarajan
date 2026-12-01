@@ -32,12 +32,14 @@
 <text x="36" y="586" font-size="18" font-weight="700" fill="#fff1f4" text-anchor="start">Practice &amp; feedback</text>
 <text x="36" y="607" font-size="13" font-weight="500" fill="#ddb5c4" text-anchor="start">SayCymraeg / NeuralForge</text>
 <path d="M58 652H402" fill="none" stroke="#d99be0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="82" cy="652" r="7" fill="#271422" stroke="#d99be0" stroke-width="3"/>
-<text x="82" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Pick an exercise</text>
-<circle cx="230" cy="652" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="230" cy="652" r="3.5" fill="#d99be0"/>
-<text x="230" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Practice a skill</text>
-<circle cx="378" cy="652" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="378" cy="652" r="3.5" fill="#d99be0"/>
-<text x="378" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Get feedback</text>
+<circle cx="75" cy="652" r="7" fill="#271422" stroke="#d99be0" stroke-width="3"/>
+<text x="75" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Pick an exercise</text>
+<circle cx="180" cy="652" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="180" cy="652" r="3.5" fill="#d99be0"/>
+<text x="180" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Practice a skill</text>
+<circle cx="285" cy="652" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="285" cy="652" r="3.5" fill="#d99be0"/>
+<text x="285" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Get feedback</text>
+<circle cx="390" cy="652" r="7" fill="#271422" stroke="#d99be0" stroke-width="3"/>
+<text x="390" y="683" font-size="13" font-weight="600" fill="#fff1f4" text-anchor="middle">Act on feedback</text>
 <path d="M30 790h36" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
 <text x="77" y="795" font-size="13" font-weight="500" fill="#ddb5c4" text-anchor="start">Dashed links show patterns and possible reuse</text>
 </g></svg>
