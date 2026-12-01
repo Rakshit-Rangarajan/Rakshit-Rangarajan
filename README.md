@@ -1,114 +1,40 @@
-<div align="center">
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/name-dark.png"><img src="assets/night-station/name-light.png" width="425" alt="Rakshit Rangarajan"></picture></h1>
 
-<a href="https://rakshitr.co.in"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=34&duration=2600&pause=800&color=DC143C&center=true&vCenter=true&width=850&height=70&lines=RAKSHIT+RANGARAJAN;AI+SOLUTIONS+ENGINEER;I+BUILD+AUTONOMOUS+SYSTEMS" alt="Animated Rakshit Rangarajan introduction" /></a>
+AI solutions engineer building agent workflows, local models, and tools people can try.
 
-# RAKSHIT RANGARAJAN
-
-### `AI SOLUTIONS ENGINEER // AGENTIC SYSTEMS // AUTONOMOUS AUTOMATION`
-
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=29&duration=3400&pause=1200&color=E33A4D&center=true&vCenter=true&width=750&height=55&lines=I'm+lazy%2C+so+I+automate.;Building+the+future%2C+one+agent+at+a+time." alt="Elegant animated signature" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090909,50:250008,100:090909&height=65&section=header&text=BUILD%20%2F%20AUTOMATE%20%2F%20EVOLVE&fontColor=DC143C&fontSize=24&animation=twinkling" alt="Black and crimson animated cyberpunk title" width="100%" />
-
-[![PORTFOLIO](https://img.shields.io/badge/EXPLORE_PORTFOLIO-DC143C?style=for-the-badge&labelColor=090909)](https://rakshitr.co.in)
-[![LINKEDIN](https://img.shields.io/badge/CONNECT-DC143C?style=for-the-badge&labelColor=090909&logo=linkedin&logoColor=white)](https://linkedin.com/in/rakshit-rangarajan-2084b2211/)
-[![EMAIL](https://img.shields.io/badge/CONTACT-DC143C?style=for-the-badge&labelColor=090909&logo=gmail&logoColor=white)](mailto:rakshitr2000@gmail.com)
-
-`[ SYSTEM ONLINE ]` &nbsp; `[ BUILD > TALK ]` &nbsp; `[ AUTOMATE EVERYTHING ]`
-
-</div>
-
----
-
-
-<div align="center">
+[Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/) · [Browse all public repositories](https://github.com/Rakshit-Rangarajan?tab=repositories)
 
 <a href="https://rakshitr.co.in"><img src="./assets/cyberpunk_ai_architect_workspace.png" alt="Rakshit Rangarajan as an anime AI architect in a futuristic workspace" width="100%" /></a>
 
-<sub>THE ARCHITECT // AI SYSTEMS // BLACK & CRIMSON</sub>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
-</div>
+**Local models · AERO**
 
-### `01 // THE ARCHITECT`
+Type a documentation task and AERO suggests Calliope. The selector runs locally. The feature branch includes the model, its training examples, and tests. [Try the offline specialist selector](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model)
 
-I'm **Rakshit**, a software engineer with a **Master's in Artificial Intelligence from Cardiff University**.
+**Visual workflows · PromptFlow Studio**
 
-I don't wait for someone to assign an interesting problem. I find the friction, design a solution, and build it — from AI orchestration and backend systems to interfaces, infrastructure, and delivery.
+Build a graph on a canvas, run an input through it, then export a JavaScript module. The source preview includes a provider-free input/output path. [Download the source preview](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases/tag/v0.1.0-preview.1)
 
-**My focus:** production-minded AI, multi-agent systems, grounded RAG, intelligent automation, and full-stack engineering.
+**Language learning · SayCymraeg**
 
-> **THE DIRECTIVE:** If a process is repetitive, it is a candidate for automation.
+Practice Welsh vocabulary with flashcards, try the pronunciation exercise, or start a conversation with the Ollama-backed tutor. [Explore the Welsh tutor](https://github.com/Rakshit-Rangarajan/SayCymraeg)
 
----
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="227" alt="Commit metro"></picture></h2>
 
-### `02 // THE PROJECT ARCHIVE`
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/metro-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-wide.svg">
+  <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Three tracks show recent commits to AERO, PromptFlow Studio and SayCymraeg. The commit links follow.">
+</picture>
 
-| PROJECT | DESIGNATION | MISSION |
-|:---|:---|:---|
-| **PANTHEON** | `MULTI-AGENT` | A network of specialized AI agents coordinating knowledge and work |
-| **AERO** | `AUTONOMOUS DELIVERY` | Enterprise development, release, and operations automation |
-| **NEURALFORGE** | `AI EDUCATION` | Immersive engineering mentorship and learning experiences |
-| **MNEMOSYNE** | `KNOWLEDGE SYSTEM` | Source-grounded knowledge capture, search, and retrieval |
-| **OUROBOROS** | `SELF-EVOLUTION` | Experimental software that evolves through successive updates |
-| **IRIS** | `AI COMPANION` | An expressive AI assistant spanning desktop and mobile |
+Three recent commits from each default branch, oldest to newest. Snapshot taken December 1, 2026.
 
-<div align="center">
+- AERO · [4fa3f19](https://github.com/Rakshit-Rangarajan/AERO/commit/4fa3f1942e9dccee3425972240c6af34ea52cdcc) · [90dde78](https://github.com/Rakshit-Rangarajan/AERO/commit/90dde783777401e1e92eb20ee508b4182408471a) · [c08e149](https://github.com/Rakshit-Rangarajan/AERO/commit/c08e149fdec63cf8af13043b9a37b4ec1f22cf99)
+- PromptFlow Studio · [1c1bc38](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/1c1bc38cc24a4aac0dbdfc284a8f2a253ae0e6d6) · [05e5fb6](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/05e5fb656a5078df73d5d6cae9c8c5df67b8e3f2) · [ca414c5](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/commit/ca414c53774332c403f95678c4f27cd8dad3458e)
+- SayCymraeg · [5b398a7](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/5b398a7b89577deed3c23f6417c56ddb1d92bfc4) · [08679b2](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/08679b26dbe8c8f6090a47721e3cd6fbbcb78c7d) · [2cd6b00](https://github.com/Rakshit-Rangarajan/SayCymraeg/commit/2cd6b004658dfc6235daf571f821814bc303217a)
 
-[![EXPLORE THE PROJECTS](https://img.shields.io/badge/ACCESS_PROJECT_ARCHIVE-RED?style=for-the-badge&labelColor=080808)](https://rakshitr.co.in)
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
-</div>
-
----
-
-### `03 // TECHNOLOGY MATRIX`
-
-<div align="center">
-
-**FOUR SYSTEMS. ONE ENGINEERING MIND.**
-
-</div>
-
-| SYSTEM | CAPABILITIES |
-|:---|:---|
-| **[ 01 ] INTELLIGENCE** | `RAG` `AGENTS` `LANGGRAPH` `LANGCHAIN` `OLLAMA` |
-| **[ 02 ] APPLICATIONS** | `PYTHON` `C#` `ASP.NET CORE` `ANGULAR` `TYPESCRIPT` |
-| **[ 03 ] MEMORY** | `POSTGRESQL` `PGVECTOR` `MONGODB` `REDIS` |
-| **[ 04 ] OPERATIONS** | `PODMAN` `LINUX` `PLAYWRIGHT` `REST APIS` |
-
-```text
-                 ┌─────────────────────┐
-                 │   INTELLIGENCE      │
-                 │  Agents / RAG / LLM │
-                 └──────────┬──────────┘
-                            │
-           ┌────────────────▼────────────────┐
-           │       APPLICATION LAYER         │
-           │       APIs / UX / Logic         │
-           └──────────┬──────────┬───────────┘
-                      │          │
-               ┌──────▼───┐ ┌────▼───────────┐
-               │  MEMORY  │ │   OPERATIONS   │
-               │ Data/RAG │ │  Test/Deploy   │
-               └──────────┘ └────────────────┘
-```
-
----
-
-### `04 // OPERATING PRINCIPLES`
-
-**01.** Identify the actual problem, not just its symptoms.  
-**02.** Build the smallest system that solves it properly.  
-**03.** Automate repetitive work.  
-**04.** Test it, ship it, and keep improving it.
-
----
-
-<div align="center">
-
-### `YOUR NEXT PROBLEM COULD BE MY NEXT AUTOMATION.`
-
-[![LET'S BUILD](https://img.shields.io/badge/LET'S_BUILD_SOMETHING-DC143C?style=for-the-badge&labelColor=080808)](https://rakshitr.co.in)
-
-<sub>BLACK // CRIMSON // FUTURE</sub>
-
-</div>
+I’m a software engineer with a master’s in Artificial Intelligence from Cardiff University. I work on agent workflows, source-grounded retrieval, and the interfaces and infrastructure that make them usable.
