@@ -1,50 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="628" viewBox="0 0 880 628" role="img" aria-labelledby="title desc"><title id="title">Project Metro</title><desc id="desc">Three app routes share transfer stations for grounding answers, checking sources, grounding lessons, and reviewing feedback.</desc><g font-family="system-ui,sans-serif">
-<rect x="1" y="1" width="878" height="626" rx="20" fill="#180d16" stroke="#603049"/>
-<text x="28" y="46" font-size="30" font-weight="740" fill="#fff1f4" text-anchor="start">Project Metro</text>
-<text x="28" y="71" font-size="15" font-weight="500" fill="#ddb5c4" text-anchor="start">Shared capabilities across app workflows</text>
-<text x="28" y="111" font-size="19" font-weight="720" fill="#fff1f4" text-anchor="start">Engineering workflows</text>
-<text x="852" y="111" font-size="14" font-weight="550" fill="#ddb5c4" text-anchor="end">AERO / PromptFlow</text>
-<text x="28" y="289" font-size="19" font-weight="720" fill="#fff1f4" text-anchor="start">Evidence &amp; answers</text>
-<text x="852" y="289" font-size="14" font-weight="550" fill="#ddb5c4" text-anchor="end">Hermes / Orb</text>
-<text x="28" y="467" font-size="19" font-weight="720" fill="#fff1f4" text-anchor="start">Practice &amp; feedback</text>
-<text x="852" y="467" font-size="14" font-weight="550" fill="#ddb5c4" text-anchor="end">SayCymraeg / NeuralForge</text>
-<path d="M323 150V328" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<path d="M562 150V328" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<path d="M323 328V506" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<path d="M562 328V506" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<path d="M104 150H562" fill="none" stroke="#ff9bb0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M104 328H562" fill="none" stroke="#f16c9f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M104 506H750" fill="none" stroke="#d99be0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="104" cy="150" r="7" fill="#271422" stroke="#ff9bb0" stroke-width="3"/>
-<text x="104" y="181" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Draft a task</text>
-<circle cx="323" cy="150" r="9" fill="#271422" stroke="#ff9bb0" stroke-width="3"/><circle cx="323" cy="150" r="3.5" fill="#ff9bb0"/>
-<text x="323" y="181" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Route a request</text>
-<circle cx="562" cy="150" r="9" fill="#271422" stroke="#ff9bb0" stroke-width="3"/><circle cx="562" cy="150" r="3.5" fill="#ff9bb0"/>
-<text x="562" y="181" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Review output</text>
-<circle cx="104" cy="328" r="7" fill="#271422" stroke="#f16c9f" stroke-width="3"/>
-<text x="104" y="359" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Gather sources</text>
-<circle cx="323" cy="328" r="9" fill="#271422" stroke="#f16c9f" stroke-width="3"/><circle cx="323" cy="328" r="3.5" fill="#f16c9f"/>
-<text x="323" y="359" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Retrieve sources</text>
-<circle cx="562" cy="328" r="9" fill="#271422" stroke="#f16c9f" stroke-width="3"/><circle cx="562" cy="328" r="3.5" fill="#f16c9f"/>
-<text x="562" y="359" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Verify evidence</text>
-<circle cx="104" cy="506" r="7" fill="#271422" stroke="#d99be0" stroke-width="3"/>
-<text x="104" y="537" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Pick an exercise</text>
-<circle cx="323" cy="506" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="323" cy="506" r="3.5" fill="#d99be0"/>
-<text x="323" y="537" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Practice a skill</text>
-<circle cx="562" cy="506" r="9" fill="#271422" stroke="#d99be0" stroke-width="3"/><circle cx="562" cy="506" r="3.5" fill="#d99be0"/>
-<text x="562" y="537" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Get feedback</text>
-<circle cx="750" cy="506" r="7" fill="#271422" stroke="#d99be0" stroke-width="3"/>
-<text x="750" y="537" font-size="15" font-weight="600" fill="#fff1f4" text-anchor="middle">Act on feedback</text>
-<rect x="246.0" y="225" width="154" height="26" rx="8" fill="#271422" stroke="#603049"/>
-<text x="323" y="243" font-size="13" font-weight="620" fill="#ddb5c4" text-anchor="middle">Ground the answer</text>
-<rect x="489.0" y="225" width="146" height="26" rx="8" fill="#271422" stroke="#603049"/>
-<text x="562" y="243" font-size="13" font-weight="620" fill="#ddb5c4" text-anchor="middle">Check the source</text>
-<rect x="254.0" y="403" width="138" height="26" rx="8" fill="#271422" stroke="#603049"/>
-<text x="323" y="421" font-size="13" font-weight="620" fill="#ddb5c4" text-anchor="middle">Ground a lesson</text>
-<rect x="493.0" y="403" width="138" height="26" rx="8" fill="#271422" stroke="#603049"/>
-<text x="562" y="421" font-size="13" font-weight="620" fill="#ddb5c4" text-anchor="middle">Review feedback</text>
-<path d="M30 581h34" fill="none" stroke="#ddb5c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
-<text x="75" y="586" font-size="14" font-weight="500" fill="#ddb5c4" text-anchor="start">Dashed links show patterns and possible reuse</text>
-<circle cx="641" cy="581" r="9" fill="#180d16" stroke="#ff9bb0" stroke-width="3"/><circle cx="641" cy="581" r="3.5" fill="#ff9bb0"/>
-<text x="658" y="586" font-size="14" font-weight="500" fill="#ddb5c4" text-anchor="start">Transfer station</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="663" viewBox="0 0 1000 663" role="img" aria-labelledby="title desc"><title id="title">Project Metro</title><desc id="desc">Five transit lines group 19 repositories by primary language. Public stations are filled and private stations are outlined.</desc><style>@media(prefers-reduced-motion:reduce){.train{display:none}}</style><defs><clipPath id="portrait"><circle cx="500" cy="354" r="29"/></clipPath></defs><g font-family="system-ui,sans-serif">
+<rect x="1" y="1" width="998" height="661" fill="#150c14" stroke="#4e2d43" rx="19"/>
+<text x="28" y="42" font-size="30" font-weight="740" fill="#fff1f5" text-anchor="start">Project Metro</text>
+<text x="28" y="68" font-size="15" font-weight="500" fill="#dfb9c9" text-anchor="start">Languages are lines. Projects are stops.</text>
+<path d="M42 133H373L475 367.3333333333333H525L627 133H958" stroke="#82c3ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="28" y="91" width="108" height="24" fill="#23141f" stroke="#4e2d43" rx="7"/>
+<text x="39" y="107" font-size="13" font-weight="730" fill="#82c3ff" text-anchor="start">TypeScript</text>
+<circle cx="84" cy="133" r="6" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="84" y="160" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">AERO</text>
+<circle cx="170" cy="133" r="6" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="170" y="118" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">SayCymraeg</text>
+<circle cx="256" cy="133" r="6" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="256" y="160" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">HTML Email Builder</text>
+<circle cx="342" cy="133" r="6" fill="#150c14" stroke="#82c3ff" stroke-width="2"/>
+<text x="342" y="118" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">NeuralForge</text>
+<circle cx="654" cy="133" r="6" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="654" y="160" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Orb</text>
+<circle cx="724" cy="133" r="6" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="724" y="118" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">CrypticScribe</text>
+<circle cx="794" cy="133" r="6" fill="#150c14" stroke="#82c3ff" stroke-width="2"/>
+<text x="794" y="160" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">AERO-BM</text>
+<circle cx="864" cy="133" r="6" fill="#150c14" stroke="#82c3ff" stroke-width="2"/>
+<text x="864" y="118" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">ResoBot</text>
+<circle cx="934" cy="133" r="6" fill="#150c14" stroke="#82c3ff" stroke-width="2"/>
+<text x="934" y="160" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">SlideDeck Pro</text>
+<rect class="train" x="48" y="129" width="16" height="8" rx="4" fill="#fff1f5" stroke="#82c3ff" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;122 0;122 0" keyTimes="0;.72;1" dur="7s" begin="-0s" repeatCount="indefinite"/></rect>
+<path d="M42 243H373L475 367.3333333333333H525L627 243H958" stroke="#ffd375" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="28" y="201" width="108" height="24" fill="#23141f" stroke="#4e2d43" rx="7"/>
+<text x="39" y="217" font-size="13" font-weight="730" fill="#ffd375" text-anchor="start">JavaScript</text>
+<circle cx="243" cy="243" r="6" fill="#ffd375" stroke="#ffd375" stroke-width="2"/>
+<text x="243" y="270" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">PromptFlow Studio</text>
+<circle cx="765" cy="243" r="6" fill="#150c14" stroke="#ffd375" stroke-width="2"/>
+<text x="765" y="270" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Mnemosyne</text>
+<rect class="train" x="48" y="239" width="16" height="8" rx="4" fill="#fff1f5" stroke="#ffd375" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;150 0;150 0" keyTimes="0;.72;1" dur="8s" begin="-2s" repeatCount="indefinite"/></rect>
+<path d="M42 353H373L475 354.0H525L627 353H958" stroke="#bdb2ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="28" y="311" width="108" height="24" fill="#23141f" stroke="#4e2d43" rx="7"/>
+<text x="39" y="327" font-size="13" font-weight="730" fill="#bdb2ff" text-anchor="start">Python</text>
+<circle cx="243" cy="353" r="6" fill="#150c14" stroke="#bdb2ff" stroke-width="2"/>
+<text x="243" y="380" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Hermes</text>
+<circle cx="765" cy="353" r="6" fill="#150c14" stroke="#bdb2ff" stroke-width="2"/>
+<text x="765" y="380" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Morpheus</text>
+<rect class="train" x="48" y="349" width="16" height="8" rx="4" fill="#fff1f5" stroke="#bdb2ff" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;150 0;150 0" keyTimes="0;.72;1" dur="9s" begin="-4s" repeatCount="indefinite"/></rect>
+<path d="M42 463H373L475 340.6666666666667H525L627 463H958" stroke="#ff917e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="28" y="421" width="108" height="24" fill="#23141f" stroke="#4e2d43" rx="7"/>
+<text x="39" y="437" font-size="13" font-weight="730" fill="#ff917e" text-anchor="start">HTML</text>
+<circle cx="243" cy="463" r="6" fill="#ff917e" stroke="#ff917e" stroke-width="2"/>
+<text x="243" y="490" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">ForgeFit</text>
+<circle cx="765" cy="463" r="6" fill="#150c14" stroke="#ff917e" stroke-width="2"/>
+<text x="765" y="490" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">The Office</text>
+<path d="M42 573H373L475 340.6666666666667H525L627 573H958" stroke="#cda9c5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 7"/>
+<rect x="28" y="531" width="108" height="24" fill="#23141f" stroke="#4e2d43" rx="7"/>
+<text x="39" y="547" font-size="13" font-weight="730" fill="#cda9c5" text-anchor="start">Unclassified</text>
+<circle cx="179" cy="573" r="6" fill="#150c14" stroke="#cda9c5" stroke-width="2"/>
+<text x="179" y="600" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Iris</text>
+<circle cx="313" cy="573" r="6" fill="#150c14" stroke="#cda9c5" stroke-width="2"/>
+<text x="313" y="558" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">MNEMOS</text>
+<circle cx="700" cy="573" r="6" fill="#150c14" stroke="#cda9c5" stroke-width="2"/>
+<text x="700" y="600" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">Project Athena</text>
+<circle cx="851" cy="573" r="6" fill="#150c14" stroke="#cda9c5" stroke-width="2"/>
+<text x="851" y="558" font-size="13" font-weight="620" fill="#fff1f5" text-anchor="middle">PULSE</text>
+<circle cx="500" cy="354" r="36" fill="#150c14" stroke="#4e2d43" stroke-width="2"/>
+<image href="data:image/jpeg;base64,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" x="471" y="325" width="58" height="58" clip-path="url(#portrait)"/>
+<circle cx="500" cy="354" r="29" fill="none" stroke="#fff1f5" stroke-width="2.5"/>
+<rect x="392" y="386" width="216" height="25" fill="#23141f" stroke="#4e2d43" rx="10"/>
+<text x="500" y="403" font-size="13" font-weight="720" fill="#fff1f5" text-anchor="middle">Rakshit Rangarajan</text>
+<circle cx="35" cy="632" r="4" fill="#82c3ff" stroke="#82c3ff" stroke-width="2"/>
+<text x="48" y="636" font-size="13" font-weight="600" fill="#dfb9c9" text-anchor="start">Public</text>
+<circle cx="117" cy="632" r="4" fill="#150c14" stroke="#82c3ff" stroke-width="2"/>
+<text x="130" y="636" font-size="13" font-weight="600" fill="#dfb9c9" text-anchor="start">Private</text>
+<text x="972" y="636" font-size="13" font-weight="550" fill="#dfb9c9" text-anchor="end">Primary language on GitHub</text>
 </g></svg>

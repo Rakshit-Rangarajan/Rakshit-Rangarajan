@@ -52,7 +52,7 @@ I build AI tools that fit into everyday work, from a model small enough to run i
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-mobile.svg">
   <source media="(max-width: 650px)" srcset="assets/night-station/metro-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/metro-dark-wide.svg">
-  <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Open Project Metro routes and transfer stations">
+  <img src="assets/night-station/metro-light-wide.svg" width="100%" alt="Open the Project Metro directory of repositories by language">
 </picture>
 </a>
 
@@ -60,17 +60,13 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 
 ### Metro stops
 
-The stations represent capabilities. Transfer lines show where apps share a pattern or could reuse an approach.
+Each stop is a project, grouped by its primary language on GitHub. Private repositories require access.
 
-- **Engineering workflows** connect task drafting, specialist routing, and human review. See [AERO](https://github.com/Rakshit-Rangarajan/AERO) and [PromptFlow Studio](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio).
-- **Evidence and answers** connect source collection, retrieval, and verification. See [Hermes](https://github.com/Rakshit-Rangarajan/Hermes) and [Orb](https://github.com/Rakshit-Rangarajan/orb-bot).
-- **Practice and feedback** connect exercises, practice, feedback, and the next action. See [SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg) and [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge).
-
-**Private projects**
-
-GitHub access is required to open these repositories.
-
-[Hermes](https://github.com/Rakshit-Rangarajan/Hermes) · [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge) · [Iris](https://github.com/Rakshit-Rangarajan/Iris) · [Mnemosyne](https://github.com/Rakshit-Rangarajan/Mnemosyne) · [AERO-BM](https://github.com/Rakshit-Rangarajan/AERO-BM) · [MNEMOS](https://github.com/Rakshit-Rangarajan/MNEMOS) · [ResoBot](https://github.com/Rakshit-Rangarajan/ResoBot) · [The-Office](https://github.com/Rakshit-Rangarajan/The-Office) · [Morpheus](https://github.com/Rakshit-Rangarajan/Morpheus) · [Project-Athena](https://github.com/Rakshit-Rangarajan/Project-Athena) · [SlideDeck-Pro](https://github.com/Rakshit-Rangarajan/SlideDeck-Pro) · [PULSE](https://github.com/Rakshit-Rangarajan/PULSE)
+- **TypeScript** · [AERO](https://github.com/Rakshit-Rangarajan/AERO) · [SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg) · [HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder) · [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge) <sub>private</sub> · [Orb](https://github.com/Rakshit-Rangarajan/orb-bot) · [CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe) · [AERO-BM](https://github.com/Rakshit-Rangarajan/AERO-BM) <sub>private</sub> · [ResoBot](https://github.com/Rakshit-Rangarajan/ResoBot) <sub>private</sub> · [SlideDeck Pro](https://github.com/Rakshit-Rangarajan/SlideDeck-Pro) <sub>private</sub>
+- **JavaScript** · [PromptFlow Studio](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio) · [Mnemosyne](https://github.com/Rakshit-Rangarajan/Mnemosyne) <sub>private</sub>
+- **Python** · [Hermes](https://github.com/Rakshit-Rangarajan/Hermes) <sub>private</sub> · [Morpheus](https://github.com/Rakshit-Rangarajan/Morpheus) <sub>private</sub>
+- **HTML** · [ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit) · [The Office](https://github.com/Rakshit-Rangarajan/The-Office) <sub>private</sub>
+- **Unclassified** · [Iris](https://github.com/Rakshit-Rangarajan/Iris) <sub>private</sub> · [MNEMOS](https://github.com/Rakshit-Rangarajan/MNEMOS) <sub>private</sub> · [Project Athena](https://github.com/Rakshit-Rangarajan/Project-Athena) <sub>private</sub> · [PULSE](https://github.com/Rakshit-Rangarajan/PULSE) <sub>private</sub>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
