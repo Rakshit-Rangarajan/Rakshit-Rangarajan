@@ -43,6 +43,8 @@ I don't wait for someone to assign an interesting problem. I find the friction, 
 
 ### `02 // THE PROJECT ARCHIVE`
 
+[Browse the featured project index](docs/portfolio-index.md)
+
 | PROJECT | DESIGNATION | MISSION |
 |:---|:---|:---|
 | **PANTHEON** | `MULTI-AGENT` | A network of specialized AI agents coordinating knowledge and work |
