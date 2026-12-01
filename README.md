@@ -10,6 +10,15 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 
 > **“I’m lazy so I automate.”**
 
+<a href="#featured-projects">
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/mixtape-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/mixtape-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/mixtape-dark-wide.svg">
+  <img src="assets/night-station/mixtape-light-wide.svg" width="100%" alt="Project mixtape and terminal tracklist. Open the project links.">
+</picture>
+</a>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
 <a href="PROJECT-ECOSYSTEM.md">
