@@ -4,7 +4,7 @@
 
 I build AI tools that fit into everyday work, from a model small enough to run inside a Windows app to a visual editor for assembling AI workflows.
 
-[Featured projects](#featured-projects) · [More projects](#more-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
+[Project ecosystem](PROJECT-ECOSYSTEM.md) · [Featured projects](#featured-projects) · [More projects](#more-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
 
 <a href="https://rakshitr.co.in"><img src="./assets/cyberpunk_ai_architect_workspace.png" alt="Rakshit Rangarajan as an anime AI architect in a futuristic workspace" width="100%" /></a>
 
@@ -12,7 +12,16 @@ I build AI tools that fit into everyday work, from a model small enough to run i
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
-<a href="#featured-projects"><img src="assets/night-station/project-network.svg" width="720" alt="Explore the project map for AERO, PromptFlow Studio, and SayCymraeg"></a>
+<a href="PROJECT-ECOSYSTEM.md">
+<picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/night-station/ecosystem-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-station/ecosystem-dark-wide.svg">
+  <img src="assets/night-station/ecosystem-light-wide.svg" width="100%" alt="Open the AI project ecosystem map and its connection guide">
+</picture>
+</a>
+
+[Explore how the 19 projects connect](PROJECT-ECOSYSTEM.md)
 
 ### Featured projects
 
