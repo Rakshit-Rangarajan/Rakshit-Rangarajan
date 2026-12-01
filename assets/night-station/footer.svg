@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 68" width="740" height="68" role="img" aria-labelledby="title">
+  <title id="title">Open Rakshit’s website</title>
+  <rect x="1" y="1" width="738" height="66" rx="12" fill="#170b14" stroke="#69263e" stroke-width="2"/>
+
+  <path d="M24 34H186m368 0h162" stroke="#a04460" stroke-width="1.5"/>
+  <circle cx="186" cy="34" r="3" fill="#f8a7b8"/><circle cx="554" cy="34" r="3" fill="#f8a7b8"/>
+  <text x="370" y="43" text-anchor="middle" fill="#ffe7eb" font-family="system-ui,sans-serif" font-weight="600" font-size="24">rakshitr.co.in</text>
+
+</svg>

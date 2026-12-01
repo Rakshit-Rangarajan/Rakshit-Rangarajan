@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 112" width="740" height="112" role="img" aria-labelledby="title">
+  <title id="title">AI Solutions Engineer · Full-Stack Developer · Automation Builder</title>
+  <rect x="1" y="1" width="738" height="110" rx="12" fill="#170b14" stroke="#69263e" stroke-width="2"/>
+
+  <style>
+    .role { opacity: 0; animation: switch-role 12s steps(1,end) infinite; }
+    .role:first-of-type { opacity: 1; }
+    .second { animation-delay: -8s; }
+    .third { animation-delay: -4s; }
+    .echo { animation: glitch 4s steps(1,end) infinite; }
+    @keyframes switch-role { 0% { opacity: 1; } 33.333%, 100% { opacity: 0; } }
+    @keyframes glitch { 0%, 6%, 100% { transform: translate(0,0); opacity: 0; } 2% { transform: translate(-6px,-2px); opacity: .8; } 4% { transform: translate(6px,2px); opacity: .65; } }
+    @media (prefers-reduced-motion: reduce) { .role, .echo { animation: none; } .echo { opacity: 0; } }
+  </style>
+  <path d="M16 35V16h112M612 96h112V77" fill="none" stroke="#ce476a" stroke-width="2"/>
+  <path d="M30 76h680M30 82h680M30 88h680" stroke="#f28ca4" stroke-opacity=".12"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="33" font-weight="700" text-anchor="middle">
+    <g class="role"><text class="echo" x="370" y="69" fill="#e2406b">AI Solutions Engineer</text><text x="370" y="69" fill="#ffe7eb">AI Solutions Engineer</text></g>
+    <g class="role second"><text class="echo" x="370" y="69" fill="#e2406b">Full-Stack Developer</text><text x="370" y="69" fill="#ffe7eb">Full-Stack Developer</text></g>
+    <g class="role third"><text class="echo" x="370" y="69" fill="#e2406b">Automation Builder</text><text x="370" y="69" fill="#ffe7eb">Automation Builder</text></g>
+  </g>
+
+</svg>

@@ -1,24 +1,24 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/name-dark.png"><img src="assets/night-station/name-light.png" width="425" alt="Rakshit Rangarajan"></picture></h1>
 
-AI solutions engineer building agent workflows, local models, and tools people can try.
+<img src="assets/night-station/designation.svg" width="740" alt="AI Solutions Engineer · Full-Stack Developer · Automation Builder">
 
-[Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/) · [Browse all public repositories](https://github.com/Rakshit-Rangarajan?tab=repositories)
+I build AI tools that fit into everyday work, from a model small enough to run inside a Windows app to a visual editor for assembling AI workflows.
+
+[Featured projects](#featured-projects) · [Metro stops](#metro-stops) · [Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/)
 
 <a href="https://rakshitr.co.in"><img src="./assets/cyberpunk_ai_architect_workspace.png" alt="Rakshit Rangarajan as an anime AI architect in a futuristic workspace" width="100%" /></a>
 
+> **“I’m lazy so I automate.”**
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
-**Local models · AERO**
+<a href="#featured-projects"><img src="assets/night-station/project-network.svg" width="720" alt="Explore the project map for AERO, PromptFlow Studio, and SayCymraeg"></a>
 
-Type a documentation task and AERO suggests Calliope. The selector runs locally. The feature branch includes the model, its training examples, and tests. [Try the offline specialist selector](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model)
+### Featured projects
 
-**Visual workflows · PromptFlow Studio**
-
-Build a graph on a canvas, run an input through it, then export a JavaScript module. The source preview includes a provider-free input/output path. [Download the source preview](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases/tag/v0.1.0-preview.1)
-
-**Language learning · SayCymraeg**
-
-Practice Welsh vocabulary with flashcards, try the pronunciation exercise, or start a conversation with the Ollama-backed tutor. [Explore the Welsh tutor](https://github.com/Rakshit-Rangarajan/SayCymraeg)
+- **AERO** helps you find the right specialist for an engineering task. Its Windows preview includes a bundled model that suggests a specialist as you type, even offline. [Explore the offline model](https://github.com/Rakshit-Rangarajan/AERO/tree/feature/bundled-agent-model)
+- **PromptFlow Studio** lets you build a workflow on a canvas, test its inputs and outputs, and export it as a JavaScript module. The source preview includes an example path that needs no model provider. [Get the source preview](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases/tag/v0.1.0-preview.1)
+- **SayCymraeg** gives Welsh learners a place to practice vocabulary, hear and repeat phrases, and chat with an Ollama-backed tutor. [Explore SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg)
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/commit-metro-dark.png"><img src="assets/night-station/commit-metro-light.png" width="227" alt="Commit metro"></picture></h2>
 
@@ -52,3 +52,11 @@ GitHub access is required to open these repositories.
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
 I’m a software engineer with a master’s in Artificial Intelligence from Cardiff University. I work on agent workflows, source-grounded retrieval, and the interfaces and infrastructure that make them usable.
+
+---
+
+## Get in touch
+
+[Website](https://rakshitr.co.in) · [LinkedIn](https://www.linkedin.com/in/rakshit-rangarajan/) · [Browse public repositories](https://github.com/Rakshit-Rangarajan?tab=repositories)
+
+<a href="https://rakshitr.co.in"><img src="assets/night-station/footer.svg" width="740" alt="Open Rakshit’s website"></a>

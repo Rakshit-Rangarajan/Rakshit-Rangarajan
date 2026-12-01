@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="title">
+  <title id="title">Project map. Local AI leads to AERO, visual workflows to PromptFlow Studio, and language learning to SayCymraeg.</title>
+  <rect x="1" y="1" width="718" height="298" rx="12" fill="#170b14" stroke="#69263e" stroke-width="2"/>
+
+  <g font-family="system-ui,sans-serif">
+    <path d="M46 56v188m0-188h55m-55 94h55m-55 94h55" fill="none" stroke="#dd5878" stroke-width="3"/>
+    <g fill="#170b14" stroke="#ff98ae" stroke-width="3">
+      <circle cx="46" cy="56" r="7"/><circle cx="46" cy="150" r="7"/><circle cx="46" cy="244" r="7"/>
+    </g>
+    <g fill="#29121e" stroke="#683149">
+      <rect x="101" y="21" width="586" height="70" rx="8"/><rect x="101" y="115" width="586" height="70" rx="8"/><rect x="101" y="209" width="586" height="70" rx="8"/>
+    </g>
+    <g fill="#f8a7b8" font-size="19" letter-spacing=".7">
+      <text x="120" y="50">LOCAL AI</text><text x="120" y="144">VISUAL WORKFLOWS</text><text x="120" y="238">LANGUAGE LEARNING</text>
+    </g>
+    <g fill="#fff0f3" font-size="26" font-weight="650">
+      <text x="120" y="77">AERO</text><text x="120" y="171">PromptFlow Studio</text><text x="120" y="265">SayCymraeg</text>
+    </g>
+    <path d="M646 56h17m-7-7 7 7-7 7m-10 87h17m-7-7 7 7-7 7m-10 87h17m-7-7 7 7-7 7" fill="none" stroke="#f8a7b8" stroke-width="2"/>
+  </g>
+
+</svg>
