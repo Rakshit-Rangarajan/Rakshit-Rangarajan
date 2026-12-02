@@ -70,6 +70,8 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/Mnemosyne"><img src="assets/projects/mnemosyne.svg" width="38" alt="Mnemosyne sage monogram"></a> <strong>Mnemosyne</strong> · A personal knowledge library for notes, links, collections, and saved source evidence. <a href="https://github.com/Rakshit-Rangarajan/Mnemosyne">Private repository</a></p>
 
+<p><a href="https://github.com/Rakshit-Rangarajan/NeuralForge"><img src="assets/projects/neuralforge.svg" width="38" alt="NeuralForge academy monogram"></a> <strong>NeuralForge</strong> · Learn AI fundamentals, get feedback on guided designs, and export project blueprints. <a href="https://github.com/Rakshit-Rangarajan/NeuralForge">Private repository</a></p>
+
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
