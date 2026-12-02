@@ -42,6 +42,14 @@
 <a href="https://github.com/Rakshit-Rangarajan/PromptFlow-Studio#try-the-no-key-starter">Try the no-key starter</a> · <a href="https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases">Source releases</a>
 </td>
 </tr>
+<tr>
+<td width="128" align="center"><a href="https://github.com/Rakshit-Rangarajan/Hermes"><img src="assets/projects/hermes.svg" width="72" alt="Hermes app mark"></a></td>
+<td>
+<strong>Hermes</strong> · Local research workspace
+<p>Collect sources, connect findings to evidence, review competing claims, and export a cited Markdown report.</p>
+<a href="https://github.com/Rakshit-Rangarajan/Hermes">Private repository</a>
+</td>
+</tr>
 </table>
 
 - **SayCymraeg** gives Welsh learners a place to practice vocabulary, hear and repeat phrases, and chat with an Ollama-backed tutor. [Explore SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg)
