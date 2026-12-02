@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Mnemosyne</title>
+  <rect x="3" y="3" width="90" height="90" rx="19" fill="#f7f8f4" stroke="#a9b7a0" stroke-width="2"/>
+  <circle cx="48" cy="48" r="32" fill="none" stroke="#73907a" stroke-width="1.5"/>
+  <path d="M25 32h11l12 21 11-21h12v3h-5v26h5v3H54v-3h5V40L47 62 34 40v21h5v3H25v-3h5V35h-5z" fill="#45654c"/>
+</svg>

@@ -68,6 +68,8 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/html-email-builder"><img src="assets/projects/fluxmail.svg" width="38" alt="FluxMail indigo code mark"></a> <strong>FluxMail AI</strong> · Edit an email template, preview it at mobile width, and export HTML. <a href="https://github.com/Rakshit-Rangarajan/html-email-builder/releases/tag/v0.1.0-editor.1">Editor preview</a></p>
 
+<p><a href="https://github.com/Rakshit-Rangarajan/Mnemosyne"><img src="assets/projects/mnemosyne.svg" width="38" alt="Mnemosyne sage monogram"></a> <strong>Mnemosyne</strong> · A personal knowledge library for notes, links, collections, and saved source evidence. <a href="https://github.com/Rakshit-Rangarajan/Mnemosyne">Private repository</a></p>
+
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
