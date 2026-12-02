@@ -120,16 +120,6 @@
 </a>
 </div>
 
-### Metro stops
-
-Each stop is a project, grouped by its primary language on GitHub. Private repositories require access.
-
-- **TypeScript** · [AERO](https://github.com/Rakshit-Rangarajan/AERO) · [SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg) · [HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder) · [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge) <sub>private</sub> · [Orb](https://github.com/Rakshit-Rangarajan/orb-bot) · [CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe) · [AERO-BM](https://github.com/Rakshit-Rangarajan/AERO-BM) <sub>private</sub> · [ResoBot](https://github.com/Rakshit-Rangarajan/ResoBot) <sub>private</sub> · [SlideDeck Pro](https://github.com/Rakshit-Rangarajan/SlideDeck-Pro) <sub>private</sub>
-- **JavaScript** · [PromptFlow Studio](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio) · [Mnemosyne](https://github.com/Rakshit-Rangarajan/Mnemosyne) <sub>private</sub>
-- **Python** · [Hermes](https://github.com/Rakshit-Rangarajan/Hermes) <sub>private</sub> · [Morpheus](https://github.com/Rakshit-Rangarajan/Morpheus) <sub>private</sub>
-- **HTML** · [ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit) · [The Office](https://github.com/Rakshit-Rangarajan/The-Office) <sub>private</sub>
-- **Unclassified** · [Iris](https://github.com/Rakshit-Rangarajan/Iris) <sub>private</sub> · [MNEMOS](https://github.com/Rakshit-Rangarajan/MNEMOS) <sub>private</sub> · [Project Athena](https://github.com/Rakshit-Rangarajan/Project-Athena) <sub>private</sub> · [PULSE](https://github.com/Rakshit-Rangarajan/PULSE) <sub>private</sub>
-
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
 <p align="center">I’m a software engineer with a master’s in Artificial Intelligence from Cardiff University. I work on agent workflows, source-grounded retrieval, and the interfaces and infrastructure that make them usable.</p>
