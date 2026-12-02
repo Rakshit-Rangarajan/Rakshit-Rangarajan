@@ -66,7 +66,8 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/orb-bot"><img src="assets/projects/orb.svg" width="38" alt="Orb's violet sparkle launcher"></a> <strong>Orb</strong> · Customize a floating chat widget and try it on a fictional bookshop website. <a href="https://github.com/Rakshit-Rangarajan/orb-bot/releases/tag/v0.1.0-widget.1">Widget preview</a></p>
 
-- **[HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder)** · Turn campaign notes into editable email blocks with Gemini, preview the layout, and export HTML.
+<p><a href="https://github.com/Rakshit-Rangarajan/html-email-builder"><img src="assets/projects/fluxmail.svg" width="38" alt="FluxMail indigo code mark"></a> <strong>FluxMail AI</strong> · Edit an email template, preview it at mobile width, and export HTML. <a href="https://github.com/Rakshit-Rangarajan/html-email-builder/releases/tag/v0.1.0-editor.1">Editor preview</a></p>
+
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
