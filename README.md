@@ -34,9 +34,16 @@
 <a href="https://github.com/Rakshit-Rangarajan/AERO#feature-demos">Watch the feature demos</a> · <a href="https://github.com/Rakshit-Rangarajan/AERO/releases/tag/v0.1.0-local-ai.2">Windows x64 preview</a> · <a href="https://github.com/Rakshit-Rangarajan/AERO">Repository</a>
 </td>
 </tr>
+<tr>
+<td width="128" align="center"><a href="https://github.com/Rakshit-Rangarajan/PromptFlow-Studio"><img src="assets/projects/promptflow-studio.svg" width="78" alt="PromptFlow Studio app mark"></a></td>
+<td>
+<strong>PromptFlow Studio</strong> · Visual workflow builder
+<p>Connect input, prompt, and output nodes on a canvas, inspect the execution trace, and export JavaScript. The built-in starter runs through the local backend without provider credentials.</p>
+<a href="https://github.com/Rakshit-Rangarajan/PromptFlow-Studio#try-the-no-key-starter">Try the no-key starter</a> · <a href="https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases">Source releases</a>
+</td>
+</tr>
 </table>
 
-- **PromptFlow Studio** lets you build a workflow on a canvas, test its inputs and outputs, and export it as a JavaScript module. The source preview includes an example path that needs no model provider. [Get the source preview](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio/releases/tag/v0.1.0-preview.1)
 - **SayCymraeg** gives Welsh learners a place to practice vocabulary, hear and repeat phrases, and chat with an Ollama-backed tutor. [Explore SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg)
 
 ### More projects

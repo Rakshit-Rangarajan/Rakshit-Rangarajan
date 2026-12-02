@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="title">
+  <title id="title">PromptFlow Studio</title>
+  <!-- Waypoints glyph from Lucide.
+       Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT).
+       All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+       Permission to use, copy, modify, and/or distribute this software for any purpose with or
+       without fee is hereby granted, provided that this copyright and permission notice appear
+       in all copies. THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+       WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.
+       IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL
+       DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+       AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION
+       WITH THE USE OR PERFORMANCE OF THIS SOFTWARE. -->
+  <rect x="1" y="1" width="94" height="94" rx="20" fill="#edf6ff" stroke="#9ccef9" stroke-width="2"/>
+  <g transform="translate(20 20) scale(2.333)" fill="none" stroke="#0672ce" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="4.5" r="2.5"/>
+    <path d="m10.2 6.3-3.9 3.9"/>
+    <circle cx="4.5" cy="12" r="2.5"/>
+    <path d="M7 12h10"/>
+    <circle cx="19.5" cy="12" r="2.5"/>
+    <path d="m13.8 17.7 3.9-3.9"/>
+    <circle cx="12" cy="19.5" r="2.5"/>
+  </g>
+</svg>
