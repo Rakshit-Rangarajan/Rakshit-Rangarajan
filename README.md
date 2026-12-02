@@ -64,7 +64,8 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/Iris"><img src="assets/projects/iris.svg" width="38" alt="IRIS companion robot"></a> <strong>IRIS</strong> · A Windows and Android companion prototype with an offline character studio and expressive reactions. <a href="https://github.com/Rakshit-Rangarajan/Iris">Private repository</a></p>
 
-- **[Orb](https://github.com/Rakshit-Rangarajan/orb-bot)** · Style an AI chat widget and embed it in a website using a script, iframe, or React.
+<p><a href="https://github.com/Rakshit-Rangarajan/orb-bot"><img src="assets/projects/orb.svg" width="38" alt="Orb's violet sparkle launcher"></a> <strong>Orb</strong> · Customize a floating chat widget and try it on a fictional bookshop website. <a href="https://github.com/Rakshit-Rangarajan/orb-bot/releases/tag/v0.1.0-widget.1">Widget preview</a></p>
+
 - **[HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder)** · Turn campaign notes into editable email blocks with Gemini, preview the layout, and export HTML.
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
