@@ -29,7 +29,7 @@
 <tr>
 <td width="128" align="center"><a href="https://github.com/Rakshit-Rangarajan/AERO"><img src="assets/projects/aero-logo.png" width="110" alt="AERO project logo"></a></td>
 <td>
-<strong>AERO</strong> · Local-first engineering workspace
+<strong>AERO</strong> · Autonomous Enterprise Release &amp; Operations
 <p>Choose a specialist, keep engineering sessions, and search project documents locally. The portable Windows preview includes a bundled classifier that suggests a specialist while you type.</p>
 <a href="https://github.com/Rakshit-Rangarajan/AERO#feature-demos">Watch the feature demos</a> · <a href="https://github.com/Rakshit-Rangarajan/AERO/releases/tag/v0.1.0-local-ai.2">Windows x64 preview</a> · <a href="https://github.com/Rakshit-Rangarajan/AERO">Repository</a>
 </td>
