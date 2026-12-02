@@ -50,9 +50,15 @@
 <a href="https://github.com/Rakshit-Rangarajan/Hermes">Private repository</a>
 </td>
 </tr>
+<tr>
+<td width="128" align="center"><a href="https://github.com/Rakshit-Rangarajan/SayCymraeg"><img src="assets/projects/saycymraeg.png" width="76" alt="SayCymraeg’s Welsh dragon badge"></a></td>
+<td>
+<strong>SayCymraeg</strong> · Everyday Welsh practice
+<p>Flip four phrase cards, test your recall, and see what you remembered. The offline lesson opens in a browser without an account.</p>
+<a href="https://github.com/Rakshit-Rangarajan/SayCymraeg/releases/tag/v0.1.0-offline.1">Offline lesson</a> · <a href="https://github.com/Rakshit-Rangarajan/SayCymraeg#feature-demos">Feature demos</a>
+</td>
+</tr>
 </table>
-
-- **SayCymraeg** gives Welsh learners a place to practice vocabulary, hear and repeat phrases, and chat with an Ollama-backed tutor. [Explore SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg)
 
 ### More projects
 
