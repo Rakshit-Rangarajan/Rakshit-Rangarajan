@@ -74,7 +74,7 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/ForgeFit"><img src="assets/projects/forgefit.svg" width="70" alt="ForgeFit black and red wordmark"></a> <strong>ForgeFit</strong> · Mark a sample workout complete and try the water log in a mobile guest demo. <a href="https://github.com/Rakshit-Rangarajan/ForgeFit/releases/tag/v0.1.0-guest.1">Guest demo</a></p>
 
-- **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
+<p><a href="https://github.com/Rakshit-Rangarajan/CrypticScribe"><img src="assets/projects/crypticscribe.svg" width="38" alt="CrypticScribe emerald processor mark"></a> <strong>CrypticScribe</strong> · Rehearse interactive training decks or import a JSON deck into a keyboard-friendly presenter. <a href="https://github.com/Rakshit-Rangarajan/CrypticScribe/releases/tag/v0.1.0-presenter.1">Presenter preview</a></p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
 
@@ -119,6 +119,16 @@
 </picture>
 </a>
 </div>
+
+### Metro stops
+
+Each stop is a project, grouped by its primary language on GitHub. Private repositories require access.
+
+- **TypeScript** · [AERO](https://github.com/Rakshit-Rangarajan/AERO) · [SayCymraeg](https://github.com/Rakshit-Rangarajan/SayCymraeg) · [HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder) · [NeuralForge](https://github.com/Rakshit-Rangarajan/NeuralForge) <sub>private</sub> · [Orb](https://github.com/Rakshit-Rangarajan/orb-bot) · [CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe) · [AERO-BM](https://github.com/Rakshit-Rangarajan/AERO-BM) <sub>private</sub> · [ResoBot](https://github.com/Rakshit-Rangarajan/ResoBot) <sub>private</sub> · [SlideDeck Pro](https://github.com/Rakshit-Rangarajan/SlideDeck-Pro) <sub>private</sub>
+- **JavaScript** · [PromptFlow Studio](https://github.com/Rakshit-Rangarajan/PromptFlow-Studio) · [Mnemosyne](https://github.com/Rakshit-Rangarajan/Mnemosyne) <sub>private</sub>
+- **Python** · [Hermes](https://github.com/Rakshit-Rangarajan/Hermes) <sub>private</sub> · [Morpheus](https://github.com/Rakshit-Rangarajan/Morpheus) <sub>private</sub>
+- **HTML** · [ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit) · [The Office](https://github.com/Rakshit-Rangarajan/The-Office) <sub>private</sub>
+- **Unclassified** · [Iris](https://github.com/Rakshit-Rangarajan/Iris) <sub>private</sub> · [MNEMOS](https://github.com/Rakshit-Rangarajan/MNEMOS) <sub>private</sub> · [Project Athena](https://github.com/Rakshit-Rangarajan/Project-Athena) <sub>private</sub> · [PULSE](https://github.com/Rakshit-Rangarajan/PULSE) <sub>private</sub>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/about-dark.png"><img src="assets/night-station/about-light.png" width="107" alt="About"></picture></h2>
 
