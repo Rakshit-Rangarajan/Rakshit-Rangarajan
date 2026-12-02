@@ -62,6 +62,8 @@
 
 ### More projects
 
+<p><a href="https://github.com/Rakshit-Rangarajan/Iris"><img src="assets/projects/iris.svg" width="38" alt="IRIS companion robot"></a> <strong>IRIS</strong> · A Windows and Android companion prototype with an offline character studio and expressive reactions. <a href="https://github.com/Rakshit-Rangarajan/Iris">Private repository</a></p>
+
 - **[Orb](https://github.com/Rakshit-Rangarajan/orb-bot)** · Style an AI chat widget and embed it in a website using a script, iframe, or React.
 - **[HTML Email Builder](https://github.com/Rakshit-Rangarajan/html-email-builder)** · Turn campaign notes into editable email blocks with Gemini, preview the layout, and export HTML.
 - **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
