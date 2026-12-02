@@ -72,7 +72,8 @@
 
 <p><a href="https://github.com/Rakshit-Rangarajan/NeuralForge"><img src="assets/projects/neuralforge.svg" width="38" alt="NeuralForge academy monogram"></a> <strong>NeuralForge</strong> · Learn AI fundamentals, get feedback on guided designs, and export project blueprints. <a href="https://github.com/Rakshit-Rangarajan/NeuralForge">Private repository</a></p>
 
-- **[ForgeFit](https://github.com/Rakshit-Rangarajan/ForgeFit)** · Plan workouts around a fitness goal, track hydration, and import Samsung Health data.
+<p><a href="https://github.com/Rakshit-Rangarajan/ForgeFit"><img src="assets/projects/forgefit.svg" width="70" alt="ForgeFit black and red wordmark"></a> <strong>ForgeFit</strong> · Mark a sample workout complete and try the water log in a mobile guest demo. <a href="https://github.com/Rakshit-Rangarajan/ForgeFit/releases/tag/v0.1.0-guest.1">Guest demo</a></p>
+
 - **[CrypticScribe](https://github.com/Rakshit-Rangarajan/CrypticScribe)** · Present training decks on Claude Code and AI-assisted sprints, or import a deck from JSON.
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-station/project-map-dark.png"><img src="assets/night-station/project-map-light.png" width="192" alt="Project map"></picture></h2>
